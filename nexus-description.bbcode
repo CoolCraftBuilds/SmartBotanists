@@ -1,0 +1,58 @@
+[size=4][b]Your botanists stock their own spawn stations.[/b][/size]
+
+The mushroom spawn station is out of grain bags. The grain bags are in a rack across the room, the botanist is standing around, and nothing happens until a handler brings them over.
+
+With this mod the botanist gets them.
+
+[size=3][b]What it does[/b][/size]
+
+When a botanist has nothing to do, they check the spawn stations assigned to them. If grain bags or spore syringes are running low, they fetch more from their own supply rack.
+
+[list]
+[*]Walks, picks up and puts down using the game's own delivery behaviour. Nothing appears out of thin air.
+[*]Empty stations go first.
+[*]Only carries [b]grain bags[/b] and [b]spore syringes[/b]. Your soil, seeds and fertilizer can stay in the same rack.
+[/list]
+
+Properties have a cap on employees, so this frees up a handler for something else.
+
+[size=3][b]How to use it[/b][/size]
+
+There is no new menu. It uses the clipboard you already have:
+
+[list=1]
+[*]Pick a storage rack in the botanist's [b]Supplies[/b] field
+[*]Assign the [b]Mushroom Spawn Station[/b] to that botanist
+[*]Put grain bags and spore syringes in the rack
+[/list]
+
+[size=3][b]Good to know[/b][/size]
+
+[list]
+[*][b]Regular work goes first.[/b] A botanist with a lot of pots or beds gets around to the spawn station later. If yours never does, give the station to a quieter botanist.
+[*][b]No pay, no work.[/b] Unpaid botanists do not fetch anything.
+[*][b]Use a normal storage rack.[/b] Employees often cannot reach lockers.
+[*]Nothing is written to your save. Remove the mod and everything is vanilla again.
+[/list]
+
+[size=3][b]Settings[/b][/size]
+
+In [i]UserData/MelonPreferences.cfg[/i] under [i]SmartBotanist[/i]. Press [b]F9[/b] in game to re-read them without restarting.
+
+[list]
+[*][b]Enabled[/b] (on)
+[*][b]MaxPerTrip[/b] (20): most items carried in one trip.
+[*][b]MinPerTrip[/b] (5): do not walk for fewer than this, unless the slot is empty.
+[*][b]CheckIntervalSeconds[/b] (2)
+[*][b]Debug[/b] (off): writes down why every botanist is or is not fetching.
+[/list]
+
+[size=3][b]Compatibility[/b][/size]
+
+Tested on game version [b]0.4.9f5[/b]. Requires MelonLoader. Runs alongside Smart Chemists, Smart Handlers and Smart Slot Filter.
+
+Multiplayer is untested. Tell me if you try it.
+
+[size=3][b]Bugs, requests and source[/b][/size]
+
+Check the pinned post first, then post here or open an issue on [url=https://github.com/CoolCraftBuilds/SmartBotanists/issues]GitHub[/url]. MIT licensed: copy it, change it, re-upload it with credit.
